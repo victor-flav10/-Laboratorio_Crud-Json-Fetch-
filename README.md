@@ -5,8 +5,7 @@
 
 | Nombre | Cédula | Rol |
 |---|---|---|
-| Victor Flavio  
-  | 8-1043-1371| Backend (PHP/MySQL) |
+| Victor Flavio| 8-1043-1371| Backend (PHP/MySQL) |
 | Joshua Reyes | 8-1041-2107 | Frontend (HTML/JS/Bootstrap) |
 ---
 ## 🛒 CRUD de Productos: Fetch API + PHP OOP + MySQL
@@ -62,7 +61,7 @@ crud_productos/
 
 ---
 
-## ⚙️ Instalación
+## ⚙️ Procesos para la Instalación
 
 ### 1. Requisitos
 - XAMPP o WampServer(en nuestro caso usamos WampServer), Apache + MySQL + PHP 8 o superior
@@ -98,7 +97,7 @@ Si MySQL usa otro puerto (por ejemplo 3307): `host=localhost;port=3307;dbname=pr
 
 ### 4. Ejecutar
 
-Inicia **Apache** y **MySQL** en WAMPP y abre desde el mismo browser:
+Inicia **Apache** y **MySQL** en WAMPServer y abre desde el mismo browser:
 
 ```
 http://localhost/crud_productos/
